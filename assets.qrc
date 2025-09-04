@@ -1,0 +1,17 @@
+<RCC>
+    <qresource prefix="/">
+        <file>assets/card-back.png</file>
+        <file>assets/clubs_3.png</file>
+        <file>assets/clubs_7.png</file>
+        <file>assets/clubs_J.png</file>
+        <file>assets/diamonds_4.png</file>
+        <file>assets/diamonds_8.png</file>
+        <file>assets/diamonds_Q.png</file>
+        <file>assets/hearts_5.png</file>
+        <file>assets/hearts_9.png</file>
+        <file>assets/hearts_A.png</file>
+        <file>assets/spades_2.png</file>
+        <file>assets/spades_6.png</file>
+        <file>assets/spades_10.png</file>
+    </qresource>
+</RCC>
